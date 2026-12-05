@@ -1,1 +1,45 @@
-/*# sourceMappingURL=stylesheet.css.map */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* navigation */
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  width: 85%;
+}
+
+.left-nav {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  font-family: "JetBrains Mono", monospace;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.cta-button-small {
+  background-color: #000000;
+  color: #FEEFEE;
+  font-family: "JetBrains Mono", monospace;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+/* hackaton container */
+/* cause overview container */
+/* stats row */
+/* creative possibilites *//*# sourceMappingURL=stylesheet.css.map */

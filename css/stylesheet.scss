@@ -1,8 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 
 // variables
 
+$font-heading: 'JetBrains Mono', monospace;
+$font-body: 'Roboto', sans-serif;
+$body-size: 1.25rem;
+$button-padding: 5px;
+$universal-radius: 10px;
 $primary-pink: #A31746;
 $pale-pink: #FEEFEE;
 $primary-teal: #0D9C90;
 $pale-teal: #D7F9F4;
 $black: #000000;
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-body;
+}
+
+h1, h2, h3 {
+  font-family: $font-heading
+}
+
+
+/* navigation */
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  width: 85%;
+}
+
+.left-nav {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  font-family: $font-heading;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.cta-button-small {
+  background-color: $black;
+  color: $pale-pink;
+  font-family: $font-heading;
+  padding: $button-padding;
+  border-radius: $universal-radius;
+}
+/* hackaton container */
+
+/* cause overview container */
+
+/* stats row */
+
+/* creative possibilites */
