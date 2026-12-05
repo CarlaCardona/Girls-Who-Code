@@ -29,6 +29,19 @@ img {
   display: block;
 }
 
+/* background */
+.section--pink {
+  background-color: #A31746;
+}
+
+.section--teal {
+  background-color: #0D9C90;
+}
+
+.page-section {
+  padding: 4rem 0;
+}
+
 /* buttons and capsules */
 button,
 input[type=submit],
@@ -46,8 +59,9 @@ input[type=submit],
 
 .cta-button-small {
   color: #FEEFEE;
+  font-size: 18px;
   background-color: #000000;
-  padding: 10px 15px;
+  padding: 0.625rem 0.9375rem;
   border: none;
   border-radius: 0.76rem;
 }
@@ -56,9 +70,17 @@ input[type=submit],
   color: #FEEFEE;
   font-size: 1.3rem;
   background-color: #000000;
-  padding: 10px 50px;
+  padding: 0.625rem 3.125rem;
   border: none;
   border-radius: 0.76rem;
+}
+
+.submit-btn {
+  background-color: #0D9C90;
+  color: white;
+  border: none;
+  border-radius: 0.76rem;
+  padding: 0.625rem 0.9375rem;
 }
 
 /* invisible content container DO NOT TOUCH THIS I AM WARNING YOU */
@@ -68,13 +90,59 @@ input[type=submit],
   margin: 0 auto;
 }
 
-/* capsules and lil badgy things */
+/* capsulesand badges */
+.capsule-teal {
+  display: inline-block;
+  background-color: #0D9C90;
+  color: white;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase !important;
+  padding: 0.625rem 0.9375rem;
+  border-radius: 0.76rem;
+  line-height: 1.2;
+}
+
+.capsule-pink {
+  display: inline-block;
+  background-color: #A31746;
+  color: white;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase !important;
+  padding: 0.625rem 0.9375rem;
+  border-radius: 0.76rem;
+  line-height: 1.2;
+}
+
+.stats-num {
+  display: inline-block;
+  background-color: #000000;
+  color: white;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase !important;
+  padding: 0.625rem 0.9375rem;
+  border-radius: 0.76rem;
+  line-height: 1.2;
+}
+
 /* navigation */
 .navigation {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  gap: 50%;
+  gap: 60%;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  letter-spacing: 1.5px;
+  font-size: 18px;
 }
 
 .left-nav {
@@ -93,15 +161,32 @@ input[type=submit],
   justify-content: baseline;
 }
 
+.nav-link {
+  transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #000000;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  text-decoration-thickness: 10.5%;
+  text-underline-offset: 25%;
+  text-underline-position: from-font;
+  text-transform: uppercase;
+}
+
 /* hackathon section */
 .main {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
 }
 
 .hackathon {
   display: flex;
+  margin-bottom: 2rem;
 }
 
 .hackathon img {
@@ -111,18 +196,106 @@ input[type=submit],
 
 .hackathon-text {
   background-color: white;
-  padding: 5%;
+  padding: 4.86% 3.125%;
   border-top-left-radius: 0.76rem;
   border-bottom-left-radius: 0.76rem;
 }
 
+/* hackathon countdowns */
+.countdown {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #000000;
+  color: white;
+  padding: 0.625rem 0.9375rem;
+  border-radius: 0.76rem;
+  font-family: "JetBrains Mono", monospace;
+  min-width: 4.5rem;
+}
+
+.countdown-unit span {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.countdown-unit small {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #0D9C90;
+}
+
 /* cause overview section */
+.cause-overview {
+  display: flex;
+  justify-content: center;
+  gap: 2%;
+  margin-bottom: 2rem;
+}
+
+.cause-overview-text {
+  background-color: white;
+  padding: 4.86% 3.125%;
+  border-top-left-radius: 0.76rem;
+  border-bottom-left-radius: 0.76rem;
+  max-width: 70%;
+}
+
+.cause-overview-img {
+  border-top-left-radius: 0.76rem;
+  border-bottom-left-radius: 0.76rem;
+  max-width: 30%;
+}
+
 /* stats row */
+.stats {
+  display: flex;
+  flex-direction: row;
+  gap: 2%;
+  margin-bottom: 2rem;
+}
+
+.stats1, .stats2, .stats3 {
+  background-color: white;
+  border-radius: 0.76rem;
+  padding: 4.86% 3.125%;
+  max-height: 50%;
+}
+
+.pink-is-pretty {
+  color: #A31746;
+  text-transform: capitalize;
+  font-weight: 700;
+}
+
 /* creative possibilities section */
+.poss__heading {
+  display: flex;
+  flex-direction: row;
+  padding: 4.86% 3.125%;
+  border-radius: 0.76rem;
+  background-color: #000000;
+  color: white;
+}
+
+.poss__heading h2 {
+  flex: 5;
+}
+
+.poss__heading p {
+  flex: 5;
+}
+
 .carousel-container {
   width: 100%;
   max-width: 1200px;
-  margin: 0 auto;
+  margin-bottom: 2rem;
 }
 
 .carousel-track {
@@ -187,7 +360,7 @@ input[type=submit],
   left: 20px;
   right: 20px;
   height: 380px;
-  background: #FEEFEE;
+  background: white;
   border-radius: 20px;
   z-index: 2;
   display: flex;
@@ -205,13 +378,14 @@ input[type=submit],
   font-weight: 800;
   text-align: center;
   font-family: "JetBrains Mono", monospace;
-}
-.folder-sheet .zigzag-divider {
-  width: 100%;
-  height: 6px;
-  margin-top: 6px;
-  background: radial-gradient(circle at 5px 3px, #0D9C90 3px, transparent 3px);
-  background-size: 10px 6px;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  -webkit-text-decoration-skip-ink: none;
+          text-decoration-skip-ink: none;
+  text-decoration-color: #0D9C90;
+  text-decoration-thickness: 10.5%;
+  text-underline-offset: 25%;
+  text-underline-position: from-font;
 }
 .folder-sheet .artwork-container {
   flex: 1;
@@ -293,9 +467,8 @@ input[type=submit],
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.5px;
-  text-transform: lowercase;
-  padding: 8px 14px;
-  border-radius: 6px;
+  padding: 8px 22px;
+  border-radius: 0.76rem;
   cursor: pointer;
   z-index: 4;
   white-space: nowrap;
@@ -307,5 +480,103 @@ input[type=submit],
 }
 
 /* learning opportunities */
+.learning-opportunities {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  gap: 2%;
+  margin-bottom: 2rem;
+}
+
+.learning-what {
+  flex: 7;
+  background-color: white;
+  border-radius: 0.76rem;
+  padding: 4.86% 3.125%;
+}
+
+.learning-who {
+  flex: 3;
+  background-color: white;
+  border-radius: 0.76rem;
+  padding: 4.86% 3.125%;
+}
+
+.subhead {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
 /* newsletter form */
-/* footer *//*# sourceMappingURL=stylesheet.css.map */
+.newsletter-form {
+  width: 100%;
+  background-color: #000000;
+  padding: 5% 7%;
+  border-radius: 0.76rem;
+}
+
+.newsletter-form h3 {
+  color: #0D9C90;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.newsletter-form p {
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.newsletter-form label {
+  display: block;
+  color: white;
+  margin-bottom: 0.4rem;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 4%;
+}
+
+.form-row input[type=Email] {
+  flex: 1;
+  height: 3rem;
+  padding: 0 1rem;
+  border: none;
+  border-radius: 0.76rem;
+  background-color: white;
+  font-family: "Roboto", sans-serif;
+  font-size: 1rem;
+}
+
+.form-row .submit-btn {
+  flex: 0 0 auto;
+  padding: 0.625rem 3.125rem;
+  font-size: 1.1rem;
+}
+
+/* footer */
+.footer-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.footer-left,
+.footer-right {
+  display: flex;
+  gap: 2rem;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #000000;
+}/*# sourceMappingURL=stylesheet.css.map */

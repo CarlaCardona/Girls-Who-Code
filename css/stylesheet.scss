@@ -5,13 +5,16 @@
 
 $font-heading: 'JetBrains Mono', monospace;
 $font-body: 'Roboto', sans-serif;
-
 $body-size: 1.25rem;
-$button-padding: 10px 15px;
-$button-padding-long: 10px 50px;
+$line-height: 1.2;
+
+$button-padding: 0.625rem 0.9375rem;
+$button-padding-long: 0.625rem 3.125rem;
 $universal-radius: .76rem;
-$content-container-padding: 5%;
+$content-container-padding: 4.86% 3.125%;
 $content-container-gap: 2%;
+$bottom-margin: 2rem;
+$top-margin: 2rem;
 
 $primary-pink: #A31746;
 $pale-pink: #FEEFEE;
@@ -55,6 +58,20 @@ img {
   display: block;
 }
 
+/* background */
+
+.section--pink {
+background-color: $primary-pink;
+}
+
+.section--teal {
+background-color: $primary-teal;
+}
+
+.page-section { 
+  padding: 4rem 0; 
+}
+
 /* buttons and capsules */
 
 button,
@@ -73,6 +90,7 @@ input[type="submit"],
 
 .cta-button-small {
   color: $pale-pink;
+  font-size: 18px;
   background-color: $black;
   padding: $button-padding;
   border: none;
@@ -88,6 +106,14 @@ input[type="submit"],
   border-radius: $universal-radius;
 }
 
+.submit-btn {
+  background-color: $primary-teal;
+  color: white;
+  border: none;
+  border-radius: $universal-radius;
+  padding: $button-padding;
+}
+
 /* invisible content container DO NOT TOUCH THIS I AM WARNING YOU */
 
 .content-container {
@@ -96,14 +122,51 @@ input[type="submit"],
   margin: 0 auto;
 }
 
-/* capsules and lil badgy things */
+/* capsulesand badges */
 
 .capsule-teal {
+  display: inline-block;
+  background-color: $primary-teal;
+  color: white;
+  font-family: $font-heading;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase !important;
 
+  padding: $button-padding;
+  border-radius: $universal-radius;
+  line-height: $line-height;
 }
 
 .capsule-pink {
-  
+  display: inline-block;
+  background-color: $primary-pink;
+  color: white;
+  font-family: $font-heading;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase !important;
+
+  padding: $button-padding;
+  border-radius: $universal-radius;
+  line-height: 1.2;
+}
+
+.stats-num {
+  display: inline-block;
+  background-color: $black;
+  color: white;
+  font-family: $font-heading;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase !important;
+
+  padding: $button-padding;
+  border-radius: $universal-radius;
+  line-height: 1.2;
 }
 
 
@@ -113,7 +176,11 @@ input[type="submit"],
   display: flex;
   justify-content: space-around;
   align-items: center;
-  gap: 50%;
+  gap: 60%;
+  margin-top: $top-margin;
+  margin-bottom: $bottom-margin;
+  letter-spacing: 1.5px;
+  font-size: 18px;
 }
 
 .left-nav{
@@ -132,17 +199,35 @@ input[type="submit"],
   justify-content: baseline;
 }
 
+.nav-link {
+  transition: 
+  transform 0.3s ease-in-out,
+  filter 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: $black;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-skip-ink: none;
+  text-decoration-thickness: 10.5%;
+  text-underline-offset: 25%;
+  text-underline-position: from-font;
+  text-transform: uppercase;
+}
+
 
 /* hackathon section */
 
 .main {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
 }
 
 .hackathon {
   display: flex;
+  margin-bottom: $bottom-margin;
 }
 
 .hackathon img {
@@ -157,17 +242,106 @@ input[type="submit"],
   border-bottom-left-radius: $universal-radius;
 }
 
+  /* hackathon countdowns */
+
+  .countdown {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: $black;
+  color: white;
+  padding: $button-padding;
+  border-radius: $universal-radius;
+  font-family: $font-heading;
+  min-width: 4.5rem;
+}
+
+.countdown-unit span {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.countdown-unit small {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: $primary-teal;
+}
+
 
 /* cause overview section */
 
+.cause-overview {
+  display: flex;
+  justify-content: center;
+  gap: $content-container-gap;
+  margin-bottom: $bottom-margin;
+}
+
+.cause-overview-text {
+  background-color: white;
+  padding: $content-container-padding;
+  border-top-left-radius: $universal-radius;
+  border-bottom-left-radius: $universal-radius;
+  max-width: 70%;
+}
+
+.cause-overview-img {
+  border-top-left-radius: $universal-radius;
+  border-bottom-left-radius: $universal-radius;
+  max-width: 30%;
+}
+
 /* stats row */
 
+.stats {
+  display: flex;
+  flex-direction: row;
+  gap: $content-container-gap;
+  margin-bottom: $bottom-margin;
+}
+
+.stats1, .stats2, .stats3 {
+  background-color: white;
+  border-radius: $universal-radius;
+  padding: $content-container-padding;
+  max-height: 50%;
+}
+
+.pink-is-pretty {
+  color: $primary-pink;
+  text-transform: capitalize;
+  font-weight: 700;
+}
+
 /* creative possibilities section */
+
+.poss__heading {
+  display: flex;
+  flex-direction: row;
+  padding: $content-container-padding;
+  border-radius: $universal-radius;
+  background-color: $black;
+  color: white;
+}
+
+.poss__heading h2 {
+  flex: 5;
+}
+
+.poss__heading p {
+  flex: 5;
+}
 
 .carousel-container {
   width: 100%;
   max-width: 1200px;
-  margin: 0 auto;
+  margin-bottom: $bottom-margin;
 }
 
 .carousel-track {
@@ -239,7 +413,7 @@ input[type="submit"],
   left: 20px;
   right: 20px;
   height: 380px;
-  background: $pale-pink;
+  background: white;
   border-radius: $folder-sheet-radius;
   z-index: 2;
   display: flex;
@@ -257,14 +431,13 @@ input[type="submit"],
     font-weight: 800;
     text-align: center;
     font-family: $font-heading;
-  }
-
-  .zigzag-divider {
-    width: 100%;
-    height: 6px;
-    margin-top: 6px;
-    background: radial-gradient(circle at 5px 3px, $primary-teal 3px, transparent 3px);
-    background-size: 10px 6px;
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-skip-ink: none;
+    text-decoration-color: $primary-teal;
+    text-decoration-thickness: 10.5%;
+    text-underline-offset: 25%;
+    text-underline-position: from-font;
   }
 
   .artwork-container {
@@ -352,9 +525,8 @@ input[type="submit"],
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.5px;
-    text-transform: lowercase;
-    padding: 8px 14px;
-    border-radius: 6px;
+    padding: 8px 22px;
+    border-radius: $universal-radius;
     cursor: pointer;
     z-index: 4;
     white-space: nowrap;
@@ -369,6 +541,111 @@ input[type="submit"],
 
 /* learning opportunities */
 
+.learning-opportunities {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  gap: $content-container-gap;
+  margin-bottom: $bottom-margin;
+}
+
+.learning-what {
+  flex: 7;
+  background-color: white;
+  border-radius: $universal-radius;
+  padding: $content-container-padding;
+}
+
+.learning-who {
+  flex: 3;
+  background-color: white;
+  border-radius: $universal-radius;
+  padding: $content-container-padding;
+}
+
+.subhead {
+  font-family: $font-heading;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+
 /* newsletter form */
 
+.newsletter-form {
+  width: 100%;
+  background-color: $black;
+  padding: 5% 7%;
+  border-radius: $universal-radius;
+}
+
+.newsletter-form h3 {
+  color: $primary-teal;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.newsletter-form p {
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+}
+
+.newsletter-form label {
+  display: block;
+  color: white;
+  margin-bottom: 0.4rem;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 4%;
+}
+
+.form-row input[type="Email"] {
+  flex: 1;                     
+  height: 3rem;
+  padding: 0 1rem;
+  border: none;
+  border-radius: $universal-radius;
+  background-color: white;
+  font-family: $font-body;
+  font-size: 1rem;
+}
+
+.form-row .submit-btn {
+  flex: 0 0 auto;                    
+  padding: $button-padding-long;
+  font-size: 1.1rem;
+}
+
+
 /* footer */
+
+
+
+.footer-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: $bottom-margin;
+}
+
+.footer-left,
+.footer-right {
+  display: flex;
+  gap: 2rem;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: $black;
+}
+
+
