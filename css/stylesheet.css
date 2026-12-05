@@ -1,4 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+/* variables */
+/* folder & carousel variables */
+/* base */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -7,39 +10,302 @@
 
 body {
   font-family: "Roboto", sans-serif;
+  background-color: #A31746;
 }
 
 h1, h2, h3 {
   font-family: "JetBrains Mono", monospace;
 }
 
+a {
+  font-family: "JetBrains Mono", monospace;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* buttons and capsules */
+button,
+input[type=submit],
+.btn-toggle,
+.learn-btn,
+.cta-button-small,
+.cta-button-large,
+.submit-btn,
+.stat-badge,
+.capsule {
+  text-transform: uppercase !important;
+  font-family: "JetBrains Mono", monospace;
+  letter-spacing: 1px;
+}
+
+.cta-button-small {
+  color: #FEEFEE;
+  background-color: #000000;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 0.76rem;
+}
+
+.cta-button-large {
+  color: #FEEFEE;
+  font-size: 1.3rem;
+  background-color: #000000;
+  padding: 10px 50px;
+  border: none;
+  border-radius: 0.76rem;
+}
+
+/* invisible content container DO NOT TOUCH THIS I AM WARNING YOU */
+.content-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* capsules and lil badgy things */
 /* navigation */
 .navigation {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
-  background: transparent;
-  width: 85%;
+  gap: 50%;
 }
 
 .left-nav {
   display: flex;
+  justify-content: baseline;
   align-items: center;
-  gap: 4rem;
-  font-family: "JetBrains Mono", monospace;
-  text-decoration: none;
-  text-transform: uppercase;
+  gap: 10%;
 }
 
-.cta-button-small {
-  background-color: #000000;
-  color: #FEEFEE;
-  font-family: "JetBrains Mono", monospace;
-  padding: 5px;
-  border-radius: 10px;
+.left-nav a {
+  color: white;
 }
 
-/* hackaton container */
-/* cause overview container */
+.right-nav {
+  display: flex;
+  justify-content: baseline;
+}
+
+/* hackathon section */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hackathon {
+  display: flex;
+}
+
+.hackathon img {
+  border-top-right-radius: 0.76rem;
+  border-bottom-right-radius: 0.76rem;
+}
+
+.hackathon-text {
+  background-color: white;
+  padding: 5%;
+  border-top-left-radius: 0.76rem;
+  border-bottom-left-radius: 0.76rem;
+}
+
+/* cause overview section */
 /* stats row */
-/* creative possibilites *//*# sourceMappingURL=stylesheet.css.map */
+/* creative possibilities section */
+.carousel-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 110px 40px 60px 40px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(163, 23, 70, 0.3) transparent;
+}
+.carousel-track::-webkit-scrollbar {
+  height: 8px;
+}
+.carousel-track::-webkit-scrollbar-track {
+  background: #FEEFEE;
+  border-radius: 0.76rem;
+}
+.carousel-track::-webkit-scrollbar-thumb {
+  background: rgba(163, 23, 70, 0.4);
+  border-radius: 0.76rem;
+}
+.carousel-track::-webkit-scrollbar-thumb:hover {
+  background: #A31746;
+}
+
+.folder-wrapper {
+  position: relative;
+  flex: 0 0 360px;
+  height: 440px;
+  scroll-snap-align: center;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.folder-wrapper:hover .folder-sheet {
+  transform: translateY(-90px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+.folder-wrapper:hover .artwork-image {
+  transform: scale(1.04);
+}
+.folder-wrapper:hover .learn-btn {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.15s;
+}
+
+.folder-back {
+  position: absolute;
+  inset: 0;
+  background-color: #A31746;
+  border-radius: 26px;
+  z-index: 1;
+}
+
+.folder-sheet {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  right: 20px;
+  height: 380px;
+  background: #FEEFEE;
+  border-radius: 20px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 20px 18px;
+  transform: translateY(0);
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.55s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.folder-sheet .creator-title {
+  color: #A31746;
+  font-size: 1.15rem;
+  letter-spacing: 1px;
+  font-weight: 800;
+  text-align: center;
+  font-family: "JetBrains Mono", monospace;
+}
+.folder-sheet .zigzag-divider {
+  width: 100%;
+  height: 6px;
+  margin-top: 6px;
+  background: radial-gradient(circle at 5px 3px, #0D9C90 3px, transparent 3px);
+  background-size: 10px 6px;
+}
+.folder-sheet .artwork-container {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+  overflow: hidden;
+}
+.folder-sheet .artwork-container .artwork-image {
+  max-width: 100%;
+  max-height: 220px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  border-radius: 8px;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.folder-sheet .learn-btn {
+  text-decoration: none;
+  border: none;
+  background-color: #0D9C90;
+  color: #ffffff;
+  font-family: "JetBrains Mono", monospace;
+  padding: 9px 16px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-radius: 6px;
+  align-self: flex-end;
+  opacity: 0;
+  transform: translateY(8px);
+  cursor: pointer;
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.folder-sheet .learn-btn:hover {
+  background-color: rgb(9.8615384615, 118.3384615385, 109.2355029586);
+}
+
+.folder-front {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 215px;
+  background-color: rgb(180.8774193548, 25.5225806452, 77.6774193548);
+  border-radius: 0 0 26px 26px;
+  z-index: 3;
+  box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.12);
+}
+.folder-front::before {
+  content: "";
+  position: absolute;
+  top: -46px;
+  left: 0;
+  width: 165px;
+  height: 46px;
+  background-color: rgb(180.8774193548, 25.5225806452, 77.6774193548);
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+}
+.folder-front::after {
+  content: "";
+  position: absolute;
+  top: -16px;
+  left: 165px;
+  width: 16px;
+  height: 16px;
+  background: radial-gradient(circle at top right, transparent 16px, rgb(180.8774193548, 25.5225806452, 77.6774193548) 17px);
+}
+.folder-front .btn-toggle {
+  position: absolute;
+  top: -35px;
+  left: 10px;
+  background: #000000;
+  color: #ffffff;
+  font-family: "JetBrains Mono", monospace;
+  border: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: lowercase;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 4;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+.folder-front .btn-toggle:hover {
+  background: rgb(38.25, 38.25, 38.25);
+  transform: translateY(-1px);
+}
+
+/* learning opportunities */
+/* newsletter form */
+/* footer *//*# sourceMappingURL=stylesheet.css.map */
