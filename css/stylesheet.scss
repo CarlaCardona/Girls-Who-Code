@@ -556,6 +556,16 @@ border-radius: $universal-radius;
       border-radius: 8px;
       transition: transform 0.6s $spring-easing;
     }
+    
+    .card-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: $universal-radius;
+  pointer-events: none;
+  }
   }
 
   .learn-btn {
