@@ -12,24 +12,31 @@
     <div class="page-section section--pink">
       <div class="content-container">
         <nav class="navigation">
-            <div class="left-nav">
-                <img src="media/logo.png" alt="girls who code logo">
-                <a href="#" target="_blank" class="nav-link">Home</a>
-                <a href="#" target="_blank" class="nav-link">About</a>
-                <a href="#" target="_blank" class="nav-link">Create</a>
-                <a href="#" target="_blank" class="nav-link">Learn</a>
-            </div>
-            <div class="right-nav">
-                <button class="cta-button-small" type="button">Sign Up</button>
-            </div>
-        </nav>
+    <div class="left-nav">
+        <img src="media/logo.png" alt="girls who code logo">
+        <div class="nav-links" id="nav-links">
+            <a href="#" target="_blank" class="nav-link">Home</a>
+            <a href="#" target="_blank" class="nav-link">About</a>
+            <a href="#" target="_blank" class="nav-link">Create</a>
+            <a href="#" target="_blank" class="nav-link">Learn</a>
+        </div>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+    </button>
+
+    <div class="right-nav">
+        <button class="cta-button-small" type="button">Sign Up</button>
+    </div>
+</nav>
 
         <div class="main">
             <div class="hackathon">
                 <div class="hackathon-text">
                 <p class="capsule-teal">2027 Hackathon</p><br><br><br>
                 <h1>Code your own universe</h1>
-                <p>Bring your ideas to the Girls Who Code 202 Hackathon and build something you’re proud of.</p><br><br>
+                <p>Bring your ideas to the Girls Who Code 2027 Hackathon and build something you’re proud of.</p><br><br>
                <!--hackahton countdown clock-->
                 <div class="countdown" id="countdown" aria-live="off">
                   <div class="countdown-unit"><span id="cd-days">00</span><small>days</small></div>
@@ -52,7 +59,7 @@
                 <p>We’ve developed an AI curriculum that will reach over 200,000 students in the U.S; launched two new AI programs and a Data Science course; and are teaching students how to use AI for financial literacy, producing music, and so much more.</p><br><br>
                 </div>
 
-                <div class="cause-overview-image">
+                <div class="cause-overview-img">
                 <img src="media/cause-overview.jpg" alt="girls who code team">
                 </div>
             </div>
@@ -61,19 +68,19 @@
                 <div class="stats1">
                     <p class="stats-num">860,000</p><br><br>
                     <p class="pink-is-pretty">SERVED</p><br>
-                    <p>Girls Who Code has served 860,000 girls, women, and nonbinary individuals</p>
+                    <p>Girls Who Code has served 860,000 girls, women, and nonbinary individuals.</p>
                 </div>
 
                 <div class="stats2">
                     <p class="stats-num">85,000</p><br><br>
                     <p class="pink-is-pretty">AI STUDENTS</p><br>
-                    <p>with access to AI coursework and learning opportunities. This includes students that have engaged with our AI content through Clubs, Pathways, SPP, Challenges, AI Literacy Curriculum, and Upskill Series</p>
+                    <p>with access to AI coursework and learning opportunities. This includes students that have engaged with our AI content through Clubs, Pathways, SPP, Challenges, AI Literacy Curriculum, and Upskill Series.</p>
                 </div>
 
                 <div class="stats3">
                     <p class="stats-num">425,000</p><br><br>
                     <p class="pink-is-pretty">ALUMNI</p><br>
-                    <p>There are 425,000 Girls Who Code alumni who are college-aged or post-college aged</p>
+                    <p>There are 425,000 Girls Who Code alumni who are college-aged or post-college aged.</p>
                 </div>
             </div>
         </div>
@@ -178,7 +185,6 @@
             <h3>Sign up for our newsletter</h3>
             <p>Stay up to date with our latest workshops</p>
             <form action="#" method="post">
-              <label for="email-input"></label>
               <div class="form-row">
                 <input type="email" id="email-input" placeholder="Enter your email here" aria-label="email" required>
                 <button type="submit" class="submit-btn">SIGN ME UP!</button>
