@@ -589,6 +589,10 @@ border-radius: $universal-radius;
       background-color: darken($primary-teal, 8%);
     }
   }
+
+  .project-link {
+    text-decoration: none;
+  }
 }
 
 .folder-front {
@@ -640,11 +644,27 @@ border-radius: $universal-radius;
     cursor: pointer;
     z-index: 4;
     white-space: nowrap;
+    text-decoration: none;
+    display: inline-block;
     transition: background-color 0.2s ease, transform 0.15s ease;
+
+    &:link,
+    &:visited,
+    &:hover,
+    &:active,
+    &:focus-visible {
+      color: #fff;
+      text-decoration: none;
+    }
 
     &:hover {
       background: lighten($black, 15%);
       transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(1px);
+      background: lighten($black, 8%);
     }
   }
 }
