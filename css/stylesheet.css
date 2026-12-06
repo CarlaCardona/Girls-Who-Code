@@ -666,6 +666,12 @@ input[type=submit],
   h1 {
     font-size: 1.8rem;
   }
+  /* waves */
+  .wave-container::before {
+    background-size: 100% auto;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+  }
   /* nav */
   .left-nav,
   .nav-links {
@@ -715,10 +721,72 @@ input[type=submit],
   .left-nav {
     display: contents;
   }
+  .left-nav img {
+    order: 1;
+    width: 90px;
+  }
+  .nav-toggle {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    padding: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .nav-toggle span {
+    display: block;
+    flex: 0 0 3px;
+    min-height: 3px;
+    width: 100%;
+    background-color: #FEEFEE;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+  .nav-links,
+  .right-nav {
+    display: none;
+    width: 100%;
+  }
+  .nav-links {
+    order: 3;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem 0 1rem;
+  }
+  .right-nav {
+    order: 4;
+    justify-content: center;
+    padding-bottom: 0.5rem;
+  }
+  .navigation.is-open .nav-links,
+  .navigation.is-open .right-nav {
+    display: flex;
+  }
+  .navigation.is-open .nav-toggle span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+  .navigation.is-open .nav-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+  .navigation.is-open .nav-toggle span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
   /* hackathon */
   .hackathon {
     display: flex;
     flex-direction: column;
+  }
+  .hackathon-text,
+  .hackathon-img {
+    flex: none;
   }
   .hackathon-text {
     text-align: center;
@@ -735,12 +803,14 @@ input[type=submit],
     border-bottom-left-radius: 0.76rem;
     border-bottom-right-radius: 0.76rem;
   }
+  .countdown {
+    justify-content: center;
+  }
   /* cause overview */
   .cause-overview {
-    display: flex;
     flex-direction: column;
     text-align: center;
-    align-items: center;
+    gap: 1rem;
   }
   .cause-overview-text {
     padding: 2rem;
@@ -750,17 +820,13 @@ input[type=submit],
   }
   /*stats*/
   .stats {
-    display: flex;
     flex-direction: column;
     text-align: center;
-    align-items: center;
+    gap: 1rem;
   }
   .stats1,
   .stats2,
   .stats3 {
-    text-align: center;
-    align-items: center;
-    margin: 1rem;
     padding: 2rem;
   }
   /* creative possibilities */
@@ -777,18 +843,41 @@ input[type=submit],
   }
   /* learning opportunities */
   .learning-opportunities {
-    display: flex;
     flex-direction: column;
     text-align: center;
-    align-items: center;
-    gap: 2rem;
+    gap: 1rem;
   }
-  .learning-what {
+  .learning-what,
+  .learning-who {
     padding: 2.2rem;
+  }
+  .learning-who {
+    margin-top: 1rem;
+    margin-bottom: -4.5rem;
   }
   /* form */
   .newsletter-form {
     text-align: center;
+    align-items: stretch;
+  }
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .form-row .submit-btn {
+    padding: 0.625rem 0.9375rem;
+  }
+  /* footer */
+  .footer-links {
+    flex-direction: column;
     align-items: center;
+    gap: 1rem;
+  }
+  .footer-left,
+  .footer-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 1.5rem;
   }
 }/*# sourceMappingURL=stylesheet.css.map */

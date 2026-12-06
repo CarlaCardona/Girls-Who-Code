@@ -1,3 +1,5 @@
+// countdown
+
 const hackathonStart = new Date('2027-01-26T09:00:00');  
 
 const pad = n => String(n).padStart(2, '0');
@@ -24,3 +26,23 @@ function updateCountdown() {
 }
 
 updateCountdown();
+
+// hmamburger menu
+
+const nav = document.querySelector('.navigation');
+const navToggle = document.querySelector('.nav-toggle');
+
+if (nav && navToggle) {
+  navToggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+
+  // close the menu when a link is tapped
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
