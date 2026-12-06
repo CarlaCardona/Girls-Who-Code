@@ -39,6 +39,9 @@ img {
 }
 
 .page-section {
+  height: auto;
+  min-height: 0;
+  overflow: visible;
   padding: 4rem 0;
 }
 
@@ -240,17 +243,23 @@ input[type=submit],
 }
 
 .cause-overview-text {
+  flex: 7;
   background-color: white;
   padding: 4.86% 3.125%;
-  border-top-left-radius: 0.76rem;
-  border-bottom-left-radius: 0.76rem;
-  max-width: 70%;
+  border-radius: 0.76rem;
 }
 
 .cause-overview-img {
-  border-top-left-radius: 0.76rem;
-  border-bottom-left-radius: 0.76rem;
-  max-width: 30%;
+  flex: 3;
+  border-radius: 0.76rem;
+}
+
+.cause-overview-img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 0.76rem;
 }
 
 /* stats row */
@@ -258,14 +267,12 @@ input[type=submit],
   display: flex;
   flex-direction: row;
   gap: 2%;
-  margin-bottom: 2rem;
 }
 
 .stats1, .stats2, .stats3 {
   background-color: white;
   border-radius: 0.76rem;
   padding: 4.86% 3.125%;
-  max-height: 50%;
 }
 
 .pink-is-pretty {

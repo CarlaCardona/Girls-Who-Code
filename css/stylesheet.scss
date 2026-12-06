@@ -68,8 +68,11 @@ background-color: $primary-pink;
 background-color: $primary-teal;
 }
 
-.page-section { 
-  padding: 4rem 0; 
+.page-section {
+height: auto;
+min-height: 0;
+overflow: visible;
+padding: 4rem 0;
 }
 
 /* buttons and capsules */
@@ -284,17 +287,22 @@ input[type="submit"],
 }
 
 .cause-overview-text {
+  flex: 7;
   background-color: white;
   padding: $content-container-padding;
-  border-top-left-radius: $universal-radius;
-  border-bottom-left-radius: $universal-radius;
-  max-width: 70%;
+  border-radius: $universal-radius;
 }
 
 .cause-overview-img {
-  border-top-left-radius: $universal-radius;
-  border-bottom-left-radius: $universal-radius;
-  max-width: 30%;
+flex: 3;
+border-radius: $universal-radius;
+}
+
+.cause-overview-img img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+border-radius: $universal-radius;
 }
 
 /* stats row */
@@ -303,14 +311,12 @@ input[type="submit"],
   display: flex;
   flex-direction: row;
   gap: $content-container-gap;
-  margin-bottom: $bottom-margin;
 }
 
 .stats1, .stats2, .stats3 {
   background-color: white;
   border-radius: $universal-radius;
   padding: $content-container-padding;
-  max-height: 50%;
 }
 
 .pink-is-pretty {
