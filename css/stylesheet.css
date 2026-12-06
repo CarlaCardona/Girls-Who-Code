@@ -223,7 +223,31 @@ input[type=submit],
 
 .right-nav {
   display: flex;
-  justify-content: flex-start;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.nav-mail {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+.nav-mail .nav-mail-open {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 46px;
+  height: auto;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+.nav-mail:hover .nav-mail-closed, .nav-mail:focus-visible .nav-mail-closed {
+  opacity: 0;
+}
+.nav-mail:hover .nav-mail-open, .nav-mail:focus-visible .nav-mail-open {
+  opacity: 1;
 }
 
 .nav-link {
@@ -654,6 +678,170 @@ input[type=submit],
   text-underline-offset: 25%;
   text-underline-position: from-font;
   text-transform: uppercase;
+}
+
+/* email page */
+.email-page {
+  margin: 0;
+  background: #A31746;
+  font-family: "Roboto", sans-serif;
+  color: #000000;
+}
+
+.email-hero {
+  background: #0D9C90;
+  text-align: center;
+  padding: 4rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.email-greeting {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 2.25rem;
+  color: #D7F9F4;
+  margin: 0 0 1rem;
+}
+
+.email-subgreeting {
+  color: #fff;
+  font-weight: 700;
+  margin: 0 0 2rem;
+}
+
+.email-pill {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.76rem;
+}
+.email-pill--pink {
+  background: #A31746;
+  color: #FEEFEE;
+}
+.email-pill--teal {
+  background: #0D9C90;
+  color: #D7F9F4;
+}
+
+.email-headline {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  max-width: 22rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.email-intro {
+  max-width: 27rem;
+  color: #fff;
+  font-style: italic;
+  font-weight: 700;
+  margin: 0 0 2rem;
+}
+
+.email-stats {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.email-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 14rem;
+}
+
+.email-stat-number {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 2.5rem;
+  background: #000000;
+  color: #D7F9F4;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.76rem;
+}
+
+/* wave */
+.email-wave-stack {
+  position: relative;
+}
+
+.email-wave-white {
+  position: absolute;
+  inset: 0;
+  background: none;
+  clip-path: inset(-100px calc(50% - 248px) -2px);
+}
+.email-wave-white::before {
+  filter: brightness(0) invert(1);
+}
+
+.email-body {
+  background: #fff;
+  width: 496px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+  box-sizing: border-box;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.email-photo-frame {
+  margin-top: -8rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #000000;
+  border-radius: 0.76rem;
+  position: relative;
+  z-index: 1;
+}
+.email-photo-frame img {
+  display: block;
+  width: 100%;
+  border-radius: 0.76rem;
+}
+
+.email-text {
+  max-width: 22rem;
+  margin: 1.25rem 0 0;
+}
+.email-text--cta {
+  margin-top: 2rem;
+}
+
+.email-button {
+  margin-top: 1.25rem;
+  padding: 0.625rem 3.125rem;
+  background: #A31746;
+  color: #fff;
+  font-family: "JetBrains Mono", monospace;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  border-radius: 0.76rem;
+}
+
+.email-signoff {
+  font-family: "JetBrains Mono", monospace;
+  margin: 3rem 0 1.5rem;
+}
+
+.email-logo {
+  width: 94px;
+  height: 94px;
 }
 
 /* media queries */
